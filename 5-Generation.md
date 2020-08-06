@@ -37,7 +37,7 @@
 
 * IPv6, Web3.0
 
-## 5G 3大特性
+## 5G 3大特性[5G 特性一定要背](https://www.cht.com.tw/home/campaign/5g/index.html)
 1. **Enchanced Mobile Broadband Access, eMBB**
 
 2. **Massive Machine Type Communication, mMTC**
