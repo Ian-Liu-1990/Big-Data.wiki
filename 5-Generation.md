@@ -1,4 +1,5 @@
-## E-UTRAN New Radio-Dual Connectivity，EN-DC : 當5G基地台初期數量不足，可讓5G用戶同時無縫連接4G網路 
+### E-UTRAN New Radio-Dual Connectivity，EN-DC 
+* 定義: 將 LTE 流量和 5G NR 雙連接在一起，並且能讓設備同時接入 LTE 與 5G，先利用既有 LTE 頻段進行高速 CA（Carrier Aggregation）載波聚合，再成功接入 5G n78 頻段當5G基地台初期數量不足，可讓5G用戶同時無縫連接4G網路 
 * 定義: 5G+4G雙網服務，5G初期語音電話仍採用4G VoLTE技術，簡訊藉由4G基地台傳送，不會造成上網中斷或其他影響。
 
 
