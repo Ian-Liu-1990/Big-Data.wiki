@@ -38,11 +38,6 @@
 
 * 新材料將使用**GaN氮化鎵或是GaAs砷化鎵**材料的**RF射頻天線和功率放大器**，此材料的RF射頻天線能在更高的頻段有更高的能源效率，裝置會比較省電
 
-### 5G 與務聯網
-*  MQTT、CoAP 還是 AMQP
-
-* IPv6, Web3.0
-
 ## 5G 3大特性[5G 特性一定要背](https://www.cht.com.tw/home/campaign/5g/index.html)
 1. **Enchanced Mobile Broadband Access, eMBB**
 
