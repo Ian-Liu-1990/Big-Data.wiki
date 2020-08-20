@@ -73,4 +73,4 @@
 ----------------------------
 
 ## [分析的現象](https://zh.wikipedia.org/wiki/%E9%81%8E%E9%81%A9)
-### 1. 過適overfitting，或稱擬合過度 
+### 1. [過適(overfitting)](https://zh.wikipedia.org/wiki/%E9%81%8E%E9%81%A9)，或稱擬合過度 
