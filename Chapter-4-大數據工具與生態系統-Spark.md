@@ -47,6 +47,6 @@
 
 | 資料格式 | 演進 | 速度 |
 |:-------:|:-------:|:-------:|
-|RDD|[**未定義Schema**，必須有Map/Reduce的概念]()||
-|DataFrame||||
-|Spark SQL||||
+|RDD|[**未定義Schema**，必須有Map/Reduce的概念，作為Spark的核心操作，能完成所有Spark功能]()|Python 使用RDD比Scala慢|
+|DataFrame|[**具備定義Schema**]()|Python/Scala 使用DataFram都比RDD速度快|
+|Spark SQL|[**必須建立DataFram，登入Spark SQL temp table才可以使用Spark SQL**]()||
