@@ -1,4 +1,4 @@
-## １. Hadoop : [分散式的檔案系統，提供儲存與處理大數據的平台]()
+## １. Hadoop : [分散式的檔案系統，提供儲存與處理大數據的平台](https://www.ithome.com.tw/article/93032)
 ### Hadoop的運作架構
 * **定義** : [運作概念是**基於Master/Slave架構**]()
 
