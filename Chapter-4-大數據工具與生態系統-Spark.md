@@ -1,4 +1,4 @@
-## １. Spark  
+## １. Apache Spark  
 * **定義** : 開放原始碼的[**叢集計算的軟體框架**]()，將大數據底層[**分散式資料的讀寫和平行化運算機制抽象化並隱藏**]()，最初Spark的目標在[**改善Hadoop的MapReduce**平行計算效能]()，而提出[**核心RDD概念，in-Memory整合Hadoop生態系的資料集，**將資料**直接載入叢集記憶體內儲存**加快計算速度，並可多次重覆運算]()，而後陸續支援整個Hadoop的生態系，提供[**Spark Streaming資料串流處理**]()，[**Spark SQL互動分析**]()，和[**Machine Learning Lib**]()等
 
 ### Spark的特性(相較於Hadoop原生地MapReduce)
