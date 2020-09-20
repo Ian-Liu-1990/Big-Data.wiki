@@ -11,11 +11,8 @@
 |彈性|[**資料是無結構的，沒有Schema定義**，<u>可儲存各種形式資料，不同資料來源</u>]()|
 |可靠性(容錯性)|[**自動保存多個副本**，即使一台Server甚至一整個機架換掉，HDFS仍然可以正常運作]()|
 
-
-
-
 ## ２. Hadoop [２大核心/架構]()
-### HDFS，Hadoop Distributed File System
+### Ｉ. HDFS，Hadoop Distributed File System
 
 * **組成** : 
 
@@ -39,7 +36,7 @@
 
 6. [**跨硬體與軟體平台**]() : 可攜性
 
-### MapReduce，平行運算架構[畫上"劉勇志"的圖，P72]()
+### ＩＩ. MapReduce，平行運算架構[畫上"劉勇志"的圖，P72]()
 * [**Map** : ***將工作分割成小工作，由每台Server分別執行***]() 
 
 * [**Reduce** : ***將所有Server的運算結果彙整，回最後的結果***]()
@@ -58,5 +55,8 @@
     6. 有多個TaskTracker，可分成Mapper與Reducer:
     7. Input資料被切割成幾份，就會有幾個Mapper，決定權由Hadoop控制。
     8. Reducer數量的決定權由使用者控制
+----------------------------
+### ＩＩＩ. Hadoop Common
 
+### ＩＶ. Hadoop YARN
 
