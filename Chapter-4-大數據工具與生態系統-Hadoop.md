@@ -55,8 +55,8 @@
     1. Slave Nodes
     2. [**執行Map與Reduce的作業**]()
     3. [**儲存結果與回報作業狀態**]()
-    6. 有多個TaskTracker，可分成Mapper與Reducer:
-    7. Input資料被切割成幾份，就會有幾個Mapper，**決定權由Hadoop控制**
+    4. 由有多個TaskTracker，再被指定分成Mapper與Reducer(有些TaskTracker做Mapper，有些TaskTracker做Reducer)
+    7. **由Hadoop控制決定權**，Input資料應該被切割成幾份，就會有幾個Mapper
     8. Reducer**數量的決定權由使用者控制**
 ----------------------------
 ### ＩＩＩ. Hadoop Common
