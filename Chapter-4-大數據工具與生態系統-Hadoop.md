@@ -27,6 +27,13 @@
 |[**Master - Secondary Name Node**]()|負責[**冷備援Name Node，定期取得並備份Name Node上最新的後設資料**]()，<br>一旦Name Node故障，自動遞補|１個|
 |[**Slave - Data Node**]()|[**以Block為單位，負責資料區塊的創建，刪除與複製和資料儲存，定期傳送Block狀況給Name Node**]()| 多個(幾百幾千形成叢集)|
 
+* **Name Node，Data Node差異性**
+
+| Name Node | Data Node |
+|:----------:|:---------:|
+| Metadata中繼資料|檔案內容|
+|Metadata記憶體中|保存硬碟裡|
+|保存[**檔案，區塊，與硬碟之間的對應**]()|[**維護Block_id到Data Node本地檔案**的對應關係]()|
 
 * **分散式檔案系統設計與目標(優點)**
 1. [**硬體故障是常態而不是異常**]() : 高度容錯，即時檢測錯誤並且自動恢復，解決低成本硬體故障問題
