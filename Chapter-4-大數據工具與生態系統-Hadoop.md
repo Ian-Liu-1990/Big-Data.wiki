@@ -75,7 +75,13 @@
     * 使用Spark實現**迭帶運算**
 
 1. **ResourceManager** : [**資源管理**]()
+    1. **處理客戶端請求**
+    2. 啟動/監控ApplicationMaster
+    3. 監控NodeManager
+    4. [整個系統]()的**資源配置與調度**
 
 2. **ApplicationMaster** : [**任務調度，任務監控**]()
+    1. 為應用程式[**向ResourceManager申請資源，並分配給內部任務**]()
+    2. [**任務調度、任務監控與容錯(失敗回復)**]()
 
 3. **NodeManager** : [**單節點資源管理，接收Resource和Applicaion命令**]()
