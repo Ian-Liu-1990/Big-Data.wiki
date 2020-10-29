@@ -21,8 +21,8 @@
 
 | 架 構 | 說  明 | 數  量 |
 |:-----:|:-----:|:-----:|
-|[**Master - Name Node**]()|負責[**管理與維護HDFS系統，增加/刪除節點，並控制檔案的讀寫作業**]()| １個| 
-|[**Master - Secondary Name Node**]()|負責[**冷備援Name Node，定期取得並備份Name Node上最新的後設資料**]()，<br>一旦Name Node故障，自動遞補|１個|
+|[**Master - Name Node**]()|負責[**管理與維護HDFS系統MetaData**]()，MetaData包含[**1. 檔案名稱，2. 檔案所映射的區塊，3. 檔案所在Data Node**]()| １個| 
+|[**Master - Secondary Name Node**]()|負責[**冷備援Name Node，定期與Name Node通訊，監控並備份Name Node上最新的後設資料**]()，<br>一旦Name Node故障，自動遞補|１個|
 |[**Slave - Data Node**]()|[**以Block為單位，負責資料區塊的創建，刪除與複製和資料儲存，定期傳送Block狀況給Name Node**]()| 多個(幾百幾千形成叢集)|
 
 * **Name Node，Data Node差異性**
